@@ -1,0 +1,3 @@
+texture="texture/grass_block_top.png"
+shader="defaultShader"
+color = {1, 1, 1, 1}

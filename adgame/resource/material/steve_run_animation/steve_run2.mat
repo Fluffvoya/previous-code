@@ -1,0 +1,3 @@
+texture="texture/steve_run_animation/steve_run2.png"
+shader="defaultShader"
+color = {1, 1, 1, 1}

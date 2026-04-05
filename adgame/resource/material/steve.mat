@@ -1,0 +1,3 @@
+texture="texture/steve.png"
+shader="defaultShader"
+color = {1, 1, 1, 1}

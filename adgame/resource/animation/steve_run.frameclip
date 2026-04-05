@@ -1,0 +1,7 @@
+FPS=8
+frame_list=[
+"material/steve_run_animation/steve_run1.mat",
+"material/steve_run_animation/steve_run2.mat",
+"material/steve_run_animation/steve_run3.mat",
+"material/steve_run_animation/steve_run4.mat",
+]

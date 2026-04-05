@@ -1,0 +1,3 @@
+texture="texture/white_block.png"
+shader="defaultShader"
+color = {1, 1, 1, 1}

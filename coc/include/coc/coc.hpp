@@ -1,0 +1,14 @@
+#include <coc/parser_config.hpp>
+#include <coc/parser_log.hpp>
+#include <coc/error_list.hpp>
+#include <coc/def.hpp>
+#include <coc/option.hpp>
+#include <coc/targets.hpp>
+#include <coc/options.hpp>
+#include <coc/values.hpp>
+#include <coc/arguments.hpp>
+#include <coc/help_func.hpp>
+#include <coc/action.hpp>
+#include <coc/actions.hpp>
+#include <coc/parser.hpp>
+#include <coc/print_component.hpp>
